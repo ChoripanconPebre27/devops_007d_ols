@@ -20,6 +20,15 @@ de GitHub Actions que **se detiene** ante fallas críticas de seguridad o calida
 
 > Capturas y explicación de cada indicador: [`docs/EVIDENCIAS.md`](docs/EVIDENCIAS.md).
 
+### Control de versiones y ramas
+
+El repositorio sigue **Git Flow**: `main` (estable, con etiquetas de versión) y `develop` (integración), más ramas temporales
+`feature/*` (funcionalidades), `hotfix/*` (correcciones urgentes sobre `main`) y `release/v*` (preparar una versión).
+Los cambios se integran con **Pull Requests** y los commits siguen **Conventional Commits** (`tipo(alcance): descripción`).
+
+Modelos comparados, propósito de cada rama, convenciones, flujo paso a paso, reglas de Pull Request y trazabilidad del
+contenedor al código: [`docs/FLUJO_DE_TRABAJO.md`](docs/FLUJO_DE_TRABAJO.md).
+
 ## 2. Arquitectura
 
 ```
