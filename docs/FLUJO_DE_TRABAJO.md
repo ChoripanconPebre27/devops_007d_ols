@@ -24,10 +24,6 @@ Para este proyecto se ha seleccionado e implementado el modelo de ramificación 
 * **Entornos aislados:** facilita simular un entorno de trabajo donde múltiples funcionalidades o correcciones se desarrollan en paralelo sin interferir con la estabilidad del sistema base.
 * **Alineación con estándares empresariales:** Git Flow es idóneo para proyectos que requieren un versionado formal mediante etiquetas (*tags*) y entregas estructuradas.
 
-<!-- COMPLETAR POR EL EQUIPO (redacción propia, sin IA): 2 o 3 líneas explicando por qué Git Flow
-     y no GitHub Flow ni trunk-based para ESTE proyecto (por ejemplo: relación con el pipeline,
-     el despliegue a Kubernetes, el trabajo en pareja). La rúbrica (IE2) pide justificar "frente a otros enfoques". -->
-
 ## 3. Ramas del repositorio y su propósito
 
 | Rama | Tipo | Propósito | Se crea desde | Se integra en |
