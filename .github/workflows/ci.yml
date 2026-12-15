@@ -339,7 +339,7 @@ jobs:
 
       - name: Descargar metricas de los jobs de prueba
         if: always()
-        uses: actions/download-artifact@v5
+        uses: actions/download-artifact@v8
         with:
           pattern: ci-metrics-*
           path: metrics
